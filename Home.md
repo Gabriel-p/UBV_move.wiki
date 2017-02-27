@@ -46,7 +46,7 @@ is the cluster's name taken from the input data file):
 * `clustname_A.png`: _(B-V) vs. (U-B)_ two-color diagram (TCD) of all observed
 * `stars, segmented by intervals of V magnitude.
 
-![Segmented TCD](images/A.png)
+[[images/A.png]]
 
 * `clustname_B.png`: density map of all the extinction and distance values found
 for all the observed stars in the CMD in various bin sizes. The maximum density
