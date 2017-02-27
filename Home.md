@@ -40,11 +40,11 @@ All output is stored in the `output/` folder. The output files are (`clustname`
 is the cluster's name taken from the input data file):
 
 * `clustname_stars_out.dat`: stores all the solutions found for each star,
-* `including absolute magnitudes, intrinsic colors, extinctions, distances, and
-* `spectral types.
+including absolute magnitudes, intrinsic colors, extinctions, distances, and
+spectral types.
 
 * `clustname_A.png`: _(B-V) vs. (U-B)_ two-color diagram (TCD) of all observed
-* `stars, segmented by intervals of V magnitude.
+stars, segmented by intervals of V magnitude.
 
 [[images/A.png]]
 
@@ -54,21 +54,20 @@ value is displayed and assumed as the most likely extinction and distance values
 for the cluster (these two values can also be fixed via the `params_input.dat`
 file).
 
-![Density map](images/B.png)
+[[images/B.png]]
 
 * `clustname_C.png`: observed TCD (top left), stars with unique solutions in the
 TCD (top right), stars with unique solutions in the CMD with colors associated
 to the assigned distances (bottom left), positional chart showing stars with
 unique solutions encircled in red (bottom right).
-
-![TCD with unique solutions](images/C.png)
+[[images/C.png]]
 
 * `clustname_D.png`: TCD showing only the probable members obtained from the
 most likely extinction and distance values (top left), CMD with probable members
 shown in blue (top right), positional chart showing probable members encircled
 in blue (bottom right).
 
-![TCD with probable members](images/D.png)
+[[images/D.png]]
 
 
 [1]: https://github.com/Gabriel-p/UBV_move/releases/latest
