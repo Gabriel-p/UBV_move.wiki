@@ -7,7 +7,7 @@ This wiki explains the basic usage of the `UBV_move` code.
 
 Download the [latest release][1] of `UBV-Move`, unzip it and move inside the
 code's folder inside a terminal session (`$ cd UBV_move`). Python 3 is required
-to run the code. Install the `pip` tool with and the `python3-tk` dependency:
+to run the code. Install the `pip` tool and the `python3-tk` dependency:
 
     $ sudo apt-get install python3-pip sudo apt-get install python3-tk
 
