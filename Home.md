@@ -39,18 +39,18 @@ All output is stored in the `output/` folder. The output files are (`clustname` 
 
 * `clustname_A.png`: _(B-V) vs. (U-B)_ two-color diagram (TCD) of all observed stars, segmented by intervals of V magnitude.
 
-![Output A](modules/A.png "Segmented TCD.")
+![Segmented TCD](https://github.com/Gabriel-p/UBV_move/blob/master/modules/A.png)
 
 * `clustname_B.png`: density map of all the extinction and distance values found for all the observed stars in the CMD in various bin sizes. The maximum density value is displayed and assumed as the most likely extinction and distance values for the cluster (these two values can also be fixed via the `params_input.dat` file).
 
-![Output B](modules/B.png "Density map.")
+![Density map](https://github.com/Gabriel-p/UBV_move/blob/master/modules/B.png)
 
 * `clustname_C.png`: observed TCD (top left), stars with unique solutions in the TCD (top right), stars with unique solutions in the CMD with colors associated to the assigned distances (bottom left), positional chart showing stars with unique solutions encircled in red (bottom right).
 
-![Output C](modules/C.png "TCD with unique solutions")
+![TCD with unique solutions](https://github.com/Gabriel-p/UBV_move/blob/master/modules/C.png)
 
 * `clustname_D.png`: TCD showing only the probable members obtained from the most likely extinction and distance values (top left), CMD with probable members shown in blue (top right), positional chart showing probable members encircled in blue (bottom right).
 
-![Output D](modules/D.png "TCD with probable members.")
+![TCD with probable members](https://github.com/Gabriel-p/UBV_move/blob/master/modules/D.png)
 
 [1]: https://github.com/Gabriel-p/UBV_move/releases/latest
