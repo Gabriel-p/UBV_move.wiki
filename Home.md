@@ -11,7 +11,7 @@ Download the [latest release][1] of `UBV-Move`, unzip it and move inside the cod
 
 Then install the necessary requirements with:
 
-    $ python3 pip install -r requirements.txt
+    $ python3 -m pip install -r requirements.txt
 
 ### Running
 
