@@ -5,22 +5,42 @@ This wiki explains the basic usage of the `UBV_move` code.
 
 ### Install
 
-Download the [latest release][1] of `UBV-Move`, unzip it and move inside the
-code's folder inside a terminal session (`$ cd UBV_move`). Python 3 is required
-to run the code. Install the `pip` tool and the `python3-tk` dependency:
+1. Download the [latest release][1] of `UBV-Move`.
+1. Unzip it and move inside the code's folder within a terminal session
+   (`$ cd UBV_move`).
 
-    $ sudo apt-get install python3-pip
-    $ sudo apt-get install python3-tk
+#### Linux
 
-Then install the necessary requirements with:
+1. Install the `pip` tool and the `python3-tk` dependency:
 
-    $ python3 -m pip install -r requirements.txt
+        $ sudo apt-get install python3-pip
+        $ sudo apt-get install python3-tk
+
+1. Install the necessary requirements with:
+
+        $ python3 -m pip install -r requirements.txt
+
+#### Windows
+
+
+1. Download the Python 3.6 version of [Miniconda][2] and install it.
+1. Create an environment for the code (within the `UBV_move` folder) and
+  install the necessary packages requirements with
+
+        $ conda env create -f environment.yml
+
+1. Activate the environment with
+
+        $ activate ubvenv
+
+This last step (activation of the environment) is necessary, every time a new
+terminal session is opened. If this command is not run, the code will not run.
 
 ### Running
 
 The code is executed with the command:
 
-    python3 UBV_move.py
+    $ python3 UBV_move.py
 
 The parameters that determine the code's analysis of the input cluster(s) are
 stored in the `params_input.dat` file.
@@ -72,3 +92,4 @@ in blue (bottom right).
 
 
 [1]: https://github.com/Gabriel-p/UBV_move/releases/latest
+[2]: https://conda.io/miniconda.html
