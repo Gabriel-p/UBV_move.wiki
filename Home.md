@@ -41,7 +41,7 @@ stored in the `params_input.dat` file.
 
 ### Input
 
-The code expects all input photometric data files to exist inside the `input/'
+The code expects all input photometric data files to exist inside the `input/`
 folder. All files stored here will be processed sequentially. The column
 numbers are given in the `params_input.dat` file:
 
