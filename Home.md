@@ -16,11 +16,7 @@ install it.
 1. Create an environment for the code and install the necessary packages
 requirements with
 
-        # Under Linux
-        $ conda env create -f environment_lnx.yml
-
-        # Under Windows
-        $ conda env create -f environment_win.yml
+        $ conda create --name ubvenv matplotlib scipy astropy
 
 1. Activate the environment with
 
@@ -46,10 +42,11 @@ stored in the `params_input.dat` file.
 ### Input
 
 The code expects all input photometric data files to exist inside the `input/'
-folder. All files stored here will be processed sequentially. The format of the
-columns in the input files should follow the order:
+folder. All files stored here will be processed sequentially. The column
+numbers are given in the `params_input.dat` file:
 
-    ID  x  y  V  e_V  (B-V)  e_BV  (U-B)  e_UB
+    #   ID  x  y  V  e_V  (B-V)  e_BV  (U-B)  e_UB
+    CN   0  1  2  3    4     5      6      7     8
 
 Any extra columns will be ignored.
 
